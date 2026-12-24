@@ -38,6 +38,6 @@ I am **Affandy Ichsan**, a Software Engineer, Full-Stack Web Developer, and **SH
 **Languages & Frameworks**  
 <p align="left">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=php,laravel,js,ts,nextjs,python,c,cpp,flutter,mysql,flask,opencv,docker,nginx,ubuntu,linux,githubactions,prometheus,grafana,postman,vercel,wazuh,ruby&perline=12" alt="Engineering Stack" />
+    <img src="https://skillicons.dev/icons?i=php,laravel,js,ts,nextjs,python,c,cpp,flutter,mysql,flask,opencv,docker,nginx,ubuntu,linux,githubactions,prometheus,grafana,postman,vercel,firebase,jquery&perline=12" alt="Engineering Stack" />
   </a>
 </p>
