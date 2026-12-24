@@ -11,6 +11,10 @@
     src="./dark.svg"
     alt="Affandy Ichsan — Software Engineer, Full-Stack Web Developer, Mining IT Specialist"
   >
+
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=php,laravel,js,ts,nextjs,python,c,cpp,mysql,flask,docker,nginx,ubuntu,linux,githubactions,prometheus,grafana&theme=dark&perline=12">
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=php,laravel,js,ts,nextjs,python,c,cpp,mysql,flask,docker,nginx,ubuntu,linux,githubactions,prometheus,grafana&theme=light&perline=12">
+  <img alt="Engineering Stack" src="https://skillicons.dev/icons?i=php,laravel,js,ts,nextjs,python,c,cpp,mysql,flask,docker,nginx,ubuntu,linux,githubactions,prometheus,grafana&perline=12">
 </picture>
 
 ## About
@@ -59,3 +63,10 @@ I am **Affandy Ichsan**, a Software Engineer, Full-Stack Web Developer, and **SH
 ![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=prometheus&logoColor=white)
 ![Grafana](https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white)
 ![Wazuh](https://img.shields.io/badge/Wazuh-005571?style=for-the-badge&logo=wazuh&logoColor=white)
+
+
+<p align="left">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=php,laravel,js,ts,nextjs,python,c,cpp,mysql,flask,docker,nginx,ubuntu,linux,githubactions,prometheus,grafana&perline=12" alt="Engineering Stack" />
+  </a>
+</p>
