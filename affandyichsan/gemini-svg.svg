@@ -1,0 +1,285 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="610" viewBox="0 0 1180 610" role="img" aria-label="Affandy Ichsan — Software Engineer, Full-Stack Web Developer, Mining IT Specialist">
+  <defs>
+    
+    <linearGradient id="bg-dark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#030712" />
+      <stop offset="50%" stop-color="#07111F" />
+      <stop offset="100%" stop-color="#0B1220" />
+    </linearGradient>
+
+    <radialGradient id="glow-violet" cx="18%" cy="22%" r="48%">
+      <stop offset="0%" stop-color="#7C3AED" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#7C3AED" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="glow-cyan" cx="84%" cy="28%" r="46%">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.16" />
+      <stop offset="100%" stop-color="#22D3EE" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="glow-emerald" cx="72%" cy="88%" r="40%">
+      <stop offset="0%" stop-color="#10B981" stop-opacity="0.12" />
+      <stop offset="100%" stop-color="#10B981" stop-opacity="0" />
+    </radialGradient>
+
+    
+    <linearGradient id="accent-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7C3AED">
+        <animate attributeName="stop-color" values="#7C3AED;#22D3EE;#10B981;#7C3AED" dur="8s" repeatCount="indefinite" />
+      </stop>
+      <stop offset="50%" stop-color="#22D3EE">
+        <animate attributeName="stop-color" values="#22D3EE;#10B981;#7C3AED;#22D3EE" dur="8s" repeatCount="indefinite" />
+      </stop>
+      <stop offset="100%" stop-color="#10B981">
+        <animate attributeName="stop-color" values="#10B981;#7C3AED;#22D3EE;#10B981" dur="8s" repeatCount="indefinite" />
+      </stop>
+    </linearGradient>
+
+    
+    <linearGradient id="glass-dark" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0F172A" stop-opacity="0.62" />
+      <stop offset="100%" stop-color="#0B1220" stop-opacity="0.45" />
+    </linearGradient>
+
+    
+    <pattern id="grid-dark" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#94A3B8" stroke-width="0.5" stroke-opacity="0.06" />
+    </pattern>
+
+    
+    <pattern id="scanlines" width="4" height="4" patternUnits="userSpaceOnUse">
+      <rect width="4" height="1" fill="#22D3EE" fill-opacity="0.04" />
+    </pattern>
+
+    
+    <linearGradient id="scan-bar" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0" />
+      <stop offset="50%" stop-color="#22D3EE" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#22D3EE" stop-opacity="0" />
+    </linearGradient>
+
+    <clipPath id="frame-clip">
+      <rect x="0" y="0" width="1180" height="610" rx="22" ry="22" />
+    </clipPath>
+
+    <clipPath id="portrait-clip">
+      <rect x="52" y="106" width="388" height="340" rx="14" ry="14" />
+    </clipPath>
+
+    <style>
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+      .ascii { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 9.2px; letter-spacing: 0.7px; }
+      .label { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 11px; letter-spacing: 1.4px; text-transform: uppercase; fill: #94A3B8; }
+      .key { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 12px; fill: #22D3EE; font-weight: 600; }
+      .val { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 12.5px; fill: #F8FAFC; }
+      .muted { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 11.5px; fill: #94A3B8; }
+      .pill-text { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 11px; fill: #E2E8F0; }
+      .proj-title { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 12px; fill: #F8FAFC; font-weight: 700; }
+      .proj-desc { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 11px; fill: #94A3B8; }
+    </style>
+  </defs>
+
+  <g clip-path="url(#frame-clip)">
+    
+    <rect width="1180" height="610" fill="url(#bg-dark)" />
+    <rect width="1180" height="610" fill="url(#grid-dark)" />
+    <rect width="1180" height="610" fill="url(#glow-violet)" />
+    <rect width="1180" height="610" fill="url(#glow-cyan)" />
+    <rect width="1180" height="610" fill="url(#glow-emerald)" />
+
+    
+    <circle cx="140" cy="540" r="2" fill="#22D3EE" opacity="0.35">
+      <animate attributeName="cy" values="540;505;540" dur="7s" repeatCount="indefinite" />
+      <animate attributeName="opacity" values="0.2;0.55;0.2" dur="7s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="1090" cy="120" r="2.2" fill="#7C3AED" opacity="0.4">
+      <animate attributeName="cy" values="120;150;120" dur="9s" repeatCount="indefinite" />
+      <animate attributeName="opacity" values="0.25;0.6;0.25" dur="9s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="980" cy="560" r="1.8" fill="#10B981" opacity="0.35">
+      <animate attributeName="cy" values="560;530;560" dur="8s" repeatCount="indefinite" />
+    </circle>
+
+    
+    <rect x="0" y="0" width="1180" height="44" fill="#0B1220" fill-opacity="0.72" />
+    <line x1="0" y1="44" x2="1180" y2="44" stroke="#94A3B8" stroke-opacity="0.16" stroke-width="1" />
+    <circle cx="28" cy="22" r="5.5" fill="#EF4444" opacity="0.9" />
+    <circle cx="48" cy="22" r="5.5" fill="#F59E0B" opacity="0.9" />
+    <circle cx="68" cy="22" r="5.5" fill="#10B981" opacity="0.9" />
+    <text x="96" y="26" class="mono" font-size="12" fill="#CBD5E1">affandyichsan@github:~</text>
+
+    
+    <text x="530" y="26" class="mono" font-size="11.5" fill="#F8FAFC" opacity="0.85">Overview</text>
+    <text x="612" y="26" class="mono" font-size="11.5" fill="#94A3B8">Projects</text>
+    <text x="692" y="26" class="mono" font-size="11.5" fill="#94A3B8">Stack</text>
+    <text x="752" y="26" class="mono" font-size="11.5" fill="#94A3B8">Contact</text>
+
+    
+    <rect x="1044" y="11" width="112" height="22" rx="11" fill="#10B981" fill-opacity="0.12" stroke="#10B981" stroke-opacity="0.4" stroke-width="1" />
+    <circle cx="1060" cy="22" r="3.5" fill="#10B981">
+      <animate attributeName="opacity" values="1;0.35;1" dur="2.2s" repeatCount="indefinite" />
+    </circle>
+    <text x="1071" y="26" class="mono" font-size="10.5" fill="#34D399" font-weight="600">ONLINE</text>
+
+    
+    <rect x="32" y="64" width="428" height="514" rx="18" fill="url(#glass-dark)" stroke="#94A3B8" stroke-opacity="0.18" stroke-width="1" />
+    <rect x="52" y="80" width="388" height="26" rx="6" fill="none" />
+    <text x="54" y="96" class="label">VISUAL.MAP</text>
+    <text x="438" y="96" class="mono" font-size="10.5" fill="#22D3EE" text-anchor="end">ASCII // 1:1</text>
+
+    
+    <rect x="52" y="106" width="388" height="340" rx="14" fill="#030712" fill-opacity="0.72" stroke="#22D3EE" stroke-opacity="0.22" stroke-width="1" />
+
+    
+    <g clip-path="url(#portrait-clip)">
+      <g text-anchor="middle" fill="#E2E8F0">
+        <text x="246" y="128" class="ascii" fill="#475569" opacity="0">                     .·::::·.                     <animate attributeName="opacity" values="0;1" dur="0.2s" begin="0.10s" fill="freeze" /></text>
+        <text x="246" y="139" class="ascii" fill="#64748B" opacity="0">                  .:+*######*+:.                  <animate attributeName="opacity" values="0;1" dur="0.2s" begin="0.14s" fill="freeze" /></text>
+        <text x="246" y="150" class="ascii" fill="#94A3B8" opacity="0">                .:+%@@@@@@@@@@%+:.                <animate attributeName="opacity" values="0;1" dur="0.2s" begin="0.18s" fill="freeze" /></text>
+        <text x="246" y="161" class="ascii" fill="#CBD5E1" opacity="0">               .+%@@@@@@@@@@@@@@%+.               <animate attributeName="opacity" values="0;1" dur="0.2s" begin="0.22s" fill="freeze" /></text>
+        <text x="246" y="172" class="ascii" fill="#E2E8F0" opacity="0">               *%@@@%#*++++*#%@@@%*               <animate attributeName="opacity" values="0;1" dur="0.2s" begin="0.26s" fill="freeze" /></text>
+        <text x="246" y="183" class="ascii" fill="#F8FAFC" opacity="0">              .#@@#+::······::+#@@#.              <animate attributeName="opacity" values="0;1" dur="0.2s" begin="0.30s" fill="freeze" /></text>
+        <text x="246" y="194" class="ascii" fill="#F8FAFC" opacity="0">              .#@*:·          ·:*@#.              <animate attributeName="opacity" values="0;1" dur="0.2s" begin="0.34s" fill="freeze" /></text>
+        <text x="246" y="205" class="ascii" fill="#E2E8F0" opacity="0">              :@#:·  ::+··+::  ·:#@:              <animate attributeName="opacity" values="0;1" dur="0.2s" begin="0.38s" fill="freeze" /></text>
+        <text x="246" y="216" class="ascii" fill="#22D3EE" opacity="0">             ·*@#·  *@@+  +@@*  ·#@*·             <animate attributeName="opacity" values="0;1" dur="0.2s" begin="0.42s" fill="freeze" /></text>
+        <text x="246" y="227" class="ascii" fill="#E2E8F0" opacity="0">             :+@*:  :**·  ·**:  :*@+:             <animate attributeName="opacity" values="0;1" dur="0.2s" begin="0.46s" fill="freeze" /></text>
+        <text x="246" y="238" class="ascii" fill="#CBD5E1" opacity="0">              ·#@·     ·++·     ·@#·              <animate attributeName="opacity" values="0;1" dur="0.2s" begin="0.50s" fill="freeze" /></text>
+        <text x="246" y="249" class="ascii" fill="#E2E8F0" opacity="0">               *@+·   ·+##+·   ·+@*               <animate attributeName="opacity" values="0;1" dur="0.2s" begin="0.54s" fill="freeze" /></text>
+        <text x="246" y="260" class="ascii" fill="#CBD5E1" opacity="0">               ·%#·   ·::::·   ·#%·               <animate attributeName="opacity" values="0;1" dur="0.2s" begin="0.58s" fill="freeze" /></text>
+        <text x="246" y="271" class="ascii" fill="#94A3B8" opacity="0">                ·%#:   +%%+   :#%·                <animate attributeName="opacity" values="0;1" dur="0.2s" begin="0.62s" fill="freeze" /></text>
+        <text x="246" y="282" class="ascii" fill="#CBD5E1" opacity="0">                 ·+%+:··  ··:+%+·                 <animate attributeName="opacity" values="0;1" dur="0.2s" begin="0.66s" fill="freeze" /></text>
+        <text x="246" y="293" class="ascii" fill="#E2E8F0" opacity="0">                  ·:+########+:·                  <animate attributeName="opacity" values="0;1" dur="0.2s" begin="0.70s" fill="freeze" /></text>
+        <text x="246" y="304" class="ascii" fill="#94A3B8" opacity="0">                   ·+########+·                   <animate attributeName="opacity" values="0;1" dur="0.2s" begin="0.74s" fill="freeze" /></text>
+        <text x="246" y="315" class="ascii" fill="#F8FAFC" opacity="0">                 ·:· ·*####*· ·:·                 <animate attributeName="opacity" values="0;1" dur="0.2s" begin="0.78s" fill="freeze" /></text>
+        <text x="246" y="326" class="ascii" fill="#F8FAFC" opacity="0">             ·:+#@@#· ·+##+· ·#@@#+:·             <animate attributeName="opacity" values="0;1" dur="0.2s" begin="0.82s" fill="freeze" /></text>
+        <text x="246" y="337" class="ascii" fill="#E2E8F0" opacity="0">         ·:+%@@@@@@@%· :@@: ·%@@@@@@@%+:·         <animate attributeName="opacity" values="0;1" dur="0.2s" begin="0.86s" fill="freeze" /></text>
+        <text x="246" y="348" class="ascii" fill="#CBD5E1" opacity="0">      .:*#@@@@@@@@@@@%··%%··%@@@@@@@@@@@#*:·      <animate attributeName="opacity" values="0;1" dur="0.2s" begin="0.90s" fill="freeze" /></text>
+        <text x="246" y="359" class="ascii" fill="#94A3B8" opacity="0">    .+#@@@@@@@@@@@@@@@#:@@:#@@@@@@@@@@@@@@@#+.    <animate attributeName="opacity" values="0;1" dur="0.2s" begin="0.94s" fill="freeze" /></text>
+        <text x="246" y="370" class="ascii" fill="#7C3AED" opacity="0">   :#@@@@@@@@@@@@@@@@@* ## *@@@@@@@@@@@@@@@@@#:   <animate attributeName="opacity" values="0;1" dur="0.2s" begin="0.98s" fill="freeze" /></text>
+        <text x="246" y="381" class="ascii" fill="#94A3B8" opacity="0">  :#@@@@@@@@@@@@@@@@@@# %% #@@@@@@@@@@@@@@@@@@#:  <animate attributeName="opacity" values="0;1" dur="0.2s" begin="1.02s" fill="freeze" /></text>
+        <text x="246" y="392" class="ascii" fill="#64748B" opacity="0">  *@@@@@@@@@@@@@@@@@@@%:@@:%@@@@@@@@@@@@@@@@@@@*  <animate attributeName="opacity" values="0;1" dur="0.2s" begin="1.06s" fill="freeze" /></text>
+        <text x="246" y="403" class="ascii" fill="#64748B" opacity="0"> :%@@@@@@@@@@@@@@@@@@@# @@ #@@@@@@@@@@@@@@@@@@@%: <animate attributeName="opacity" values="0;1" dur="0.2s" begin="1.10s" fill="freeze" /></text>
+        <text x="246" y="414" class="ascii" fill="#475569" opacity="0"> #@@@@@@@@@@@@@@@@@@@@@:@@:@@@@@@@@@@@@@@@@@@@@@# <animate attributeName="opacity" values="0;1" dur="0.2s" begin="1.14s" fill="freeze" /></text>
+        <text x="246" y="425" class="ascii" fill="#475569" opacity="0"> #@@@@@@@@@@@@@@@@@@@@@%##%@@@@@@@@@@@@@@@@@@@@@# <animate attributeName="opacity" values="0;1" dur="0.2s" begin="1.18s" fill="freeze" /></text>
+        <text x="246" y="436" class="ascii" fill="#334155" opacity="0"> %@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@% <animate attributeName="opacity" values="0;1" dur="0.2s" begin="1.22s" fill="freeze" /></text>
+      </g>
+
+      
+      <rect x="52" y="106" width="388" height="340" fill="url(#scanlines)" />
+      <rect x="52" y="106" width="388" height="44" fill="url(#scan-bar)">
+        <animate attributeName="y" values="80;446;80" dur="6.5s" repeatCount="indefinite" />
+      </rect>
+    </g>
+
+    
+    <text x="246" y="480" class="mono" font-size="10.5" fill="#22D3EE" text-anchor="middle" letter-spacing="1.8">[ ENGINEERING / MINING IT ]</text>
+    <text x="246" y="506" class="mono" font-size="14" fill="#F8FAFC" text-anchor="middle" font-weight="700">Full-Stack &amp; SHE Digitalization</text>
+    <text x="246" y="528" class="muted" text-anchor="middle">Safety ecosystems, telemetry &amp; observability</text>
+
+    <rect x="82" y="544" width="328" height="24" rx="6" fill="#030712" fill-opacity="0.6" stroke="#94A3B8" stroke-opacity="0.16" />
+    <text x="246" y="560" class="mono" font-size="11" fill="#94A3B8" text-anchor="middle">~/affandyichsan $ <tspan fill="#10B981">build --ship</tspan></text>
+
+    
+    <rect x="480" y="64" width="668" height="514" rx="18" fill="url(#glass-dark)" stroke="#94A3B8" stroke-opacity="0.18" stroke-width="1" />
+    <text x="510" y="96" class="label">SYSTEM.INFO</text>
+    <text x="1118" y="96" class="mono" font-size="11" fill="#94A3B8" text-anchor="end">affandyichsan@github:~$ ./profile.sh</text>
+    <line x1="510" y1="108" x2="1118" y2="108" stroke="url(#accent-grad)" stroke-width="1.2" stroke-opacity="0.7" />
+
+    
+    <text x="510" y="152" class="mono" font-size="30" fill="#F8FAFC" font-weight="800" letter-spacing="-0.5">Affandy Ichsan</text>
+    <g transform="translate(510, 178)">
+      <text class="mono" font-size="14" fill="#22D3EE" font-weight="600" opacity="1">Software Engineer · Full-Stack Web Developer
+        <animate attributeName="opacity" values="1;1;0;0;0;0;0;0;0;1" dur="12s" repeatCount="indefinite" />
+      </text>
+      <text class="mono" font-size="14" fill="#A78BFA" font-weight="600" opacity="0">SHE Digitalization Specialist · Mining IT
+        <animate attributeName="opacity" values="0;0;0;1;1;0;0;0;0;0" dur="12s" repeatCount="indefinite" />
+      </text>
+      <text class="mono" font-size="14" fill="#34D399" font-weight="600" opacity="0">IoT &amp; Web Dev Mentor · GovTech Consultant
+        <animate attributeName="opacity" values="0;0;0;0;0;0;1;1;0;0" dur="12s" repeatCount="indefinite" />
+      </text>
+    </g>
+
+    
+    <g transform="translate(510, 214)">
+      <text x="108" y="0" class="key" text-anchor="end">&gt; ROLE</text>
+      <text x="128" y="0" class="val">SHE Digitalization Specialist</text>
+
+      <text x="108" y="25" class="key" text-anchor="end">&gt; COMPANY</text>
+      <text x="128" y="25" class="val">PT Putra Perkasa Abadi</text>
+
+      <text x="108" y="50" class="key" text-anchor="end">&gt; EXPERIENCE</text>
+      <text x="128" y="50" class="val">5+ years (Software, Data, SysAdmin, IoT)</text>
+
+      <text x="108" y="75" class="key" text-anchor="end">&gt; LOCATION</text>
+      <text x="128" y="75" class="val">Indonesia</text>
+
+      <text x="108" y="100" class="key" text-anchor="end">&gt; EDUCATION</text>
+      <text x="128" y="100" class="val">Informatics Engineering, Universitas Semarang</text>
+
+      <text x="108" y="125" class="key" text-anchor="end">&gt; FOCUS</text>
+      <text x="128" y="125" class="val">Safety Ecosystems · Big Data · Observability</text>
+    </g>
+
+    
+    <text x="510" y="370" class="label">TECH STACK</text>
+    <g transform="translate(510, 384)">
+      
+      <rect x="0" y="0" width="94" height="26" rx="8" fill="#0F172A" fill-opacity="0.7" stroke="#22D3EE" stroke-opacity="0.35" />
+      <circle cx="13" cy="13" r="3" fill="#22D3EE" /><text x="24" y="17" class="pill-text">PHP 8.3/8.4</text>
+
+      <rect x="104" y="0" width="84" height="26" rx="8" fill="#0F172A" fill-opacity="0.7" stroke="#7C3AED" stroke-opacity="0.35" />
+      <circle cx="117" cy="13" r="3" fill="#7C3AED" /><text x="128" y="17" class="pill-text">Laravel</text>
+
+      <rect x="198" y="0" width="66" height="26" rx="8" fill="#0F172A" fill-opacity="0.7" stroke="#10B981" stroke-opacity="0.35" />
+      <circle cx="211" cy="13" r="3" fill="#10B981" /><text x="222" y="17" class="pill-text">Yii2</text>
+
+      <rect x="274" y="0" width="106" height="26" rx="8" fill="#0F172A" fill-opacity="0.7" stroke="#22D3EE" stroke-opacity="0.35" />
+      <circle cx="287" cy="13" r="3" fill="#22D3EE" /><text x="298" y="17" class="pill-text">CodeIgniter</text>
+
+      <rect x="390" y="0" width="96" height="26" rx="8" fill="#0F172A" fill-opacity="0.7" stroke="#7C3AED" stroke-opacity="0.35" />
+      <circle cx="403" cy="13" r="3" fill="#7C3AED" /><text x="414" y="17" class="pill-text">TypeScript</text>
+
+      <rect x="496" y="0" width="82" height="26" rx="8" fill="#0F172A" fill-opacity="0.7" stroke="#10B981" stroke-opacity="0.35" />
+      <circle cx="509" cy="13" r="3" fill="#10B981" /><text x="520" y="17" class="pill-text">Next.js</text>
+
+      
+      <rect x="0" y="34" width="76" height="26" rx="8" fill="#0F172A" fill-opacity="0.7" stroke="#10B981" stroke-opacity="0.35" />
+      <circle cx="13" cy="47" r="3" fill="#10B981" /><text x="24" y="51" class="pill-text">Python</text>
+
+      <rect x="86" y="34" width="88" height="26" rx="8" fill="#0F172A" fill-opacity="0.7" stroke="#22D3EE" stroke-opacity="0.35" />
+      <circle cx="99" cy="47" r="3" fill="#22D3EE" /><text x="110" y="51" class="pill-text">MySQL 8.0</text>
+
+      <rect x="184" y="34" width="76" height="26" rx="8" fill="#0F172A" fill-opacity="0.7" stroke="#7C3AED" stroke-opacity="0.35" />
+      <circle cx="197" cy="47" r="3" fill="#7C3AED" /><text x="208" y="51" class="pill-text">Docker</text>
+
+      <rect x="270" y="34" width="102" height="26" rx="8" fill="#0F172A" fill-opacity="0.7" stroke="#22D3EE" stroke-opacity="0.35" />
+      <circle cx="283" cy="47" r="3" fill="#22D3EE" /><text x="294" y="51" class="pill-text">Prometheus</text>
+
+      <rect x="382" y="34" width="82" height="26" rx="8" fill="#0F172A" fill-opacity="0.7" stroke="#10B981" stroke-opacity="0.35" />
+      <circle cx="395" cy="47" r="3" fill="#10B981" /><text x="406" y="51" class="pill-text">Grafana</text>
+
+      <rect x="474" y="34" width="74" height="26" rx="8" fill="#0F172A" fill-opacity="0.7" stroke="#7C3AED" stroke-opacity="0.35" />
+      <circle cx="487" cy="47" r="3" fill="#7C3AED" /><text x="498" y="51" class="pill-text">Wazuh</text>
+    </g>
+
+    
+    <text x="510" y="472" class="label">SELECTED PROJECTS</text>
+    <g transform="translate(510, 492)">
+      <text x="0" y="0" class="proj-title">JARVIS</text>
+      <text x="116" y="0" class="proj-desc">Joint Automated Risk &amp; Vigilance Integrated System</text>
+
+      <text x="0" y="20" class="proj-title">DMS Fleet</text>
+      <text x="116" y="20" class="proj-desc">Telemetry &amp; alarm integration for 898 units (Howen &amp; Hexagon)</text>
+
+      <text x="0" y="40" class="proj-title">SAP &amp; CSMS</text>
+      <text x="116" y="40" class="proj-desc">PPA–BIB integration, PICA, subcontractor contracts &amp; PJP</text>
+    </g>
+
+    
+    <line x1="510" y1="546" x2="1118" y2="546" stroke="#94A3B8" stroke-opacity="0.16" stroke-width="1" />
+    <text x="510" y="564" class="muted">GitHub: <tspan fill="#22D3EE">github.com/affandyichsan</tspan>   ·   Email: <tspan fill="#22D3EE">affandyichsan5@gmail.com</tspan></text>
+
+    
+    <rect x="0.5" y="0.5" width="1179" height="609" rx="22" ry="22" fill="none" stroke="url(#accent-grad)" stroke-width="1.2" stroke-opacity="0.45" />
+  </g>
+</svg>

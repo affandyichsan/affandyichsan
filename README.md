@@ -1,1 +1,43 @@
-# Hi there, I'm Affandy Ichsan
+<picture>
+  <source
+    media="(prefers-color-scheme: dark)"
+    srcset="affandyichsan/dark.svg"
+  >
+  <source
+    media="(prefers-color-scheme: light)"
+    srcset="./light.svg"
+  >
+  <img
+    src="./dark.svg"
+    alt="Affandy Ichsan — Software Engineer, Full-Stack Web Developer, Mining IT Specialist"
+  >
+</picture>
+
+## About
+
+I am **Affandy Ichsan**, a Software Engineer, Full-Stack Web Developer, and **SHE Digitalization Specialist** at **PT Putra Perkasa Abadi**. With over five years of experience across software engineering, data analysis, system administration, and IoT, I build integrated safety ecosystems, real-time telemetry pipelines, and resilient Linux infrastructure for mining operations.
+
+- **Current Role:** SHE Digitalization Specialist — PT Putra Perkasa Abadi
+- **Education:** Informatics Engineering (Teknik Informatika), Universitas Semarang
+- **Mentoring:** Freelance Web Development Mentor & IoT Instructor
+- **GovTech:** Technical collaborator on municipal infrastructure data projects in Kota Semarang
+
+## Featured Projects
+
+- **JARVIS (Joint Automated Risk & Vigilance Integrated System)** — Real-time safety data pipelines, MySQL optimization, automated cron jobs, and Next.js landing page.
+- **DMS Fleet Monitoring Platform** — Hardware telemetry, alarm data, and event evidence integration for **898 operational fleet units** (HD, DT, and Unit Support) with **Howen (Transtrack)** and **Hexagon**, backed by a time-series reporting pipeline.
+- **SAP (Safety Accountability Program)** — Integrated safety accountability platform bridging PPA and BIB systems.
+- **CSMS (Contractor Safety Management System)** — PICA tracking, subcontractor contract management, and PJP evaluation.
+- **Server Observability & Alerting** — End-to-end monitoring using Prometheus, Node Exporter, Grafana OSS, and Wazuh with automated Telegram bot alerts.
+
+## Engineering Stack
+
+- **Languages & Web:** PHP (8.3 / 8.4), Laravel, Yii2, CodeIgniter, JavaScript, TypeScript, Next.js, Python, C/C++
+- **Data & AI:** MySQL 8.0, Flask, Gunicorn, Playwright, Ultralytics YOLO
+- **Infrastructure & Observability:** Ubuntu (20.04 / 24.04), Docker, Nginx, Apache2, GitHub Actions, Prometheus, Node Exporter, Grafana, Wazuh
+- **Design & Tools:** CorelDraw, Photoshop
+
+## Connect
+
+- **GitHub:** [github.com/affandyichsan](https://github.com/affandyichsan)
+- **Email:** [affandyichsan5@gmail.com](mailto:affandyichsan5@gmail.com)
