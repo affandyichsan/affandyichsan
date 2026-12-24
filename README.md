@@ -1,7 +1,7 @@
 <picture>
   <source
     media="(prefers-color-scheme: dark)"
-    srcset="affandyichsan/dark.svg"
+    srcset="affandyichsan/gemini-svg.svg"
   >
   <source
     media="(prefers-color-scheme: light)"
