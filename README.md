@@ -56,12 +56,11 @@ I am **Affandy Ichsan**, a Software Engineer, Full-Stack Web Developer, and **SH
 ![Grafana](https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white)
 ![Wazuh](https://img.shields.io/badge/Wazuh-005571?style=for-the-badge&logo=wazuh&logoColor=white)
 
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=php,laravel,js,ts,nextjs,python,c,cpp,mysql,flask,opencv,docker,nginx,ubuntu,linux,githubactions,prometheus,grafana,postman&theme=dark&perline=10">
-  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=php,laravel,js,ts,nextjs,python,c,cpp,mysql,flask,opencv,docker,nginx,ubuntu,linux,githubactions,prometheus,grafana,postman&theme=light&perline=10">
-  <img alt="Engineering Stack" src="https://skillicons.dev/icons?i=php,laravel,js,ts,nextjs,python,c,cpp,mysql,flask,opencv,docker,nginx,ubuntu,linux,githubactions,prometheus,grafana,postman&perline=10">
-</picture>
+<p align="left">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=php,laravel,js,ts,nextjs,python,c,cpp,flutter,mysql,flask,opencv,docker,nginx,ubuntu,linux,githubactions,prometheus,grafana,postman,vercel&perline=12" alt="Engineering Stack" />
+  </a>
+</p>
 
 <p align="left">
   <img src="https://img.shields.io/badge/YOLOv8%2FUltralytics-00FFFF?style=for-the-badge&logo=yolo&logoColor=black" alt="YOLO" />
