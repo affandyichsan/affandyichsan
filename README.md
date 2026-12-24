@@ -3,14 +3,6 @@
     media="(prefers-color-scheme: dark)"
     srcset="affandyichsan/gemini-svg.svg"
   >
-  <source
-    media="(prefers-color-scheme: light)"
-    srcset="./light.svg"
-  >
-  <img
-    src="./dark.svg"
-    alt="Affandy Ichsan — Software Engineer, Full-Stack Web Developer, Mining IT Specialist"
-  >
 
   <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=php,laravel,js,ts,nextjs,python,c,cpp,mysql,flask,docker,nginx,ubuntu,linux,githubactions,prometheus,grafana&theme=dark&perline=12">
   <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=php,laravel,js,ts,nextjs,python,c,cpp,mysql,flask,docker,nginx,ubuntu,linux,githubactions,prometheus,grafana&theme=light&perline=12">
@@ -65,8 +57,15 @@ I am **Affandy Ichsan**, a Software Engineer, Full-Stack Web Developer, and **SH
 ![Wazuh](https://img.shields.io/badge/Wazuh-005571?style=for-the-badge&logo=wazuh&logoColor=white)
 
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=php,laravel,js,ts,nextjs,python,c,cpp,mysql,flask,opencv,docker,nginx,ubuntu,linux,githubactions,prometheus,grafana,postman&theme=dark&perline=10">
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=php,laravel,js,ts,nextjs,python,c,cpp,mysql,flask,opencv,docker,nginx,ubuntu,linux,githubactions,prometheus,grafana,postman&theme=light&perline=10">
+  <img alt="Engineering Stack" src="https://skillicons.dev/icons?i=php,laravel,js,ts,nextjs,python,c,cpp,mysql,flask,opencv,docker,nginx,ubuntu,linux,githubactions,prometheus,grafana,postman&perline=10">
+</picture>
+
 <p align="left">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=php,laravel,js,ts,nextjs,python,c,cpp,mysql,flask,docker,nginx,ubuntu,linux,githubactions,prometheus,grafana&perline=12" alt="Engineering Stack" />
-  </a>
+  <img src="https://img.shields.io/badge/YOLOv8%2FUltralytics-00FFFF?style=for-the-badge&logo=yolo&logoColor=black" alt="YOLO" />
+  <img src="https://img.shields.io/badge/Wazuh-005571?style=for-the-badge&logo=wazuh&logoColor=white" alt="Wazuh" />
+  <img src="https://img.shields.io/badge/Yii2-0073B7?style=for-the-badge&logo=yii&logoColor=white" alt="Yii2" />
+  <img src="https://img.shields.io/badge/CodeIgniter-EF4223?style=for-the-badge&logo=codeigniter&logoColor=white" alt="CodeIgniter" />
 </p>
