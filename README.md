@@ -59,8 +59,3 @@ I am **Affandy Ichsan**, a Software Engineer, Full-Stack Web Developer, and **SH
 ![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=prometheus&logoColor=white)
 ![Grafana](https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white)
 ![Wazuh](https://img.shields.io/badge/Wazuh-005571?style=for-the-badge&logo=wazuh&logoColor=white)
-
-## Connect
-
-- **GitHub:** [github.com/affandyichsan](https://github.com/affandyichsan)
-- **Email:** [affandyichsan5@gmail.com](mailto:affandyichsan5@gmail.com)
